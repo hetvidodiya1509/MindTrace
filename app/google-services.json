@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679264624298",
+    "project_id": "mindtrace-82683",
+    "storage_bucket": "mindtrace-82683.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679264624298:android:23d88e9c9834e3c00dfad3",
+        "android_client_info": {
+          "package_name": "com.mindtrace.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYDrizvdGrha9nvsr7Azj8vQrgIoKdFSg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

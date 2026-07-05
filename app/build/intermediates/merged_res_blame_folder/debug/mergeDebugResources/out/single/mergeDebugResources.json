@@ -1,0 +1,214 @@
+[
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_sign_in.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_heat_high.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_heat_high.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\color_nav_icon_selector.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\color\\nav_icon_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_fragment_heatmap.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\fragment_heatmap.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_permission_item.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_permission_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_heat_low.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_heat_low.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_logout_btn.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_logout_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_score_card.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_score_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_splash.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_item_app_usage.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\item_app_usage.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_fragment_habits.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\fragment_habits.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_create_account.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_create_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_all_apps.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_all_apps.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_permissions.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_permissions.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_onboarding.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_heat_moderate.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_heat_moderate.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_icon_purple.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_icon_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_fragment_insights.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\fragment_insights.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_button_outline.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_button_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_gradient.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_permission_item_checked.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_permission_item_checked.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_card_dark.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_card_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-debug-48:/layout_fragment_insights.xml.flat",
+        "source": "com.mindtrace.app-main-50:/layout/fragment_insights.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_streak_card.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_streak_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_button_gradient.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_heat_extreme.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_heat_extreme.xml"
+    }
+]

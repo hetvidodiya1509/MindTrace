@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Background -->
+    <color name="bg_dark">#1A1040</color>
+    <color name="bg_medium">#231550</color>
+    <color name="bg_light">#2D1B69</color>
+    <color name="bg_card">#2A1A5E</color>
+    <color name="bg_card_dark">#1E1245</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_purple">#7C3AED</color>
+    <color name="accent_blue">#4F46E5</color>
+    <color name="accent_pink">#EC4899</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_green">#10B981</color>
+
+    <!-- Gradient Start/End -->
+    <color name="gradient_start">#00D4FF</color>
+    <color name="gradient_end">#7C3AED</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0A8D0</color>
+    <color name="text_hint">#6B5FA0</color>
+    <color name="text_cyan">#00D4FF</color>
+
+    <!-- Input Fields -->
+    <color name="input_bg">#2A1A5E</color>
+    <color name="input_border">#3D2D7A</color>
+
+    <!-- Heatmap Colors -->
+    <color name="heat_low">#3D2D7A</color>
+    <color name="heat_moderate">#7C3AED</color>
+    <color name="heat_high">#F59E0B</color>
+    <color name="heat_extreme">#EF4444</color>
+
+    <!-- Nav bar -->
+    <color name="nav_bg">#1A1040</color>
+    <color name="nav_selected">#00D4FF</color>
+    <color name="nav_unselected">#6B5FA0</color>
+
+    <!-- Status bar / transparent -->
+    <color name="transparent">#00000000</color>
+    <color name="status_color">#7C3AED</color>
+    <color name="score_card_bg">#7C3AED</color>
+    <color name="streak_card_bg">#D97706</color>
+</resources>

@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_fragment_insights.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/fragment_insights.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_activity_onboarding.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_icon_purple.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_icon_purple.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_activity_splash.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_fragment_profile.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.mindtrace.app-main-44:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_logout_btn.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_logout_btn.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_fragment_habits.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/fragment_habits.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_heat_low.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_heat_low.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_activity_sign_in.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_fragment_heatmap.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/fragment_heatmap.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_permission_item_checked.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_permission_item_checked.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_card.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_activity_main.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_streak_card.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_streak_card.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_activity_permissions.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/activity_permissions.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_heat_extreme.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_heat_extreme.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_permission_item.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_permission_item.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_heat_moderate.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_heat_moderate.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_splash.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_splash.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_fragment_home.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_card_dark.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_card_dark.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/layout_activity_create_account.xml.flat",
+        "source": "com.mindtrace.app-main-44:/layout/activity_create_account.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/color_nav_icon_selector.xml.flat",
+        "source": "com.mindtrace.app-main-44:/color/nav_icon_selector.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_heat_high.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_heat_high.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_gradient.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_score_card.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_score_card.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_ic_launcher.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_button_outline.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_input.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-merged_res-42:/drawable_bg_button_gradient.xml.flat",
+        "source": "com.mindtrace.app-main-44:/drawable/bg_button_gradient.xml"
+    }
+]
