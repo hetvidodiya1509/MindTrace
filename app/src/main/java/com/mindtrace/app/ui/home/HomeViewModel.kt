@@ -13,6 +13,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
+import com.mindtrace.app.utils.PrefsManager
 
 data class HomeStats(
     val totalScreenTimeMillis: Long = 0L,
@@ -88,6 +89,7 @@ class HomeViewModel(application: Application) : AndroidViewModel(application) {
                         nightUsageMillis = nightUsage,
                         unlockCount = unlocks
                     )
+                    PrefsManager(getApplication()).saveLastAddictionScore(score)
 
                     val stats = HomeStats(
                         totalScreenTimeMillis = totalTime,

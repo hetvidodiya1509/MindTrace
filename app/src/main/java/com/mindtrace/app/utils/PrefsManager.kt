@@ -6,46 +6,55 @@ class PrefsManager(context: Context) {
 
     private val prefs = context.getSharedPreferences("mindtrace_prefs", Context.MODE_PRIVATE)
 
+    // ── Onboarding ───────────────────────────────────────────────────────────
+
     fun setOnboardingComplete(done: Boolean) {
         prefs.edit().putBoolean("onboarding_done", done).apply()
     }
 
-    fun isOnboardingComplete(): Boolean {
-        return prefs.getBoolean("onboarding_done", false)
-    }
+    fun isOnboardingComplete(): Boolean =
+        prefs.getBoolean("onboarding_done", false)
+
+    // ── User preferences ─────────────────────────────────────────────────────
 
     fun saveUserName(name: String) {
         prefs.edit().putString("user_name", name).apply()
     }
 
-    fun getUserName(): String {
-        return prefs.getString("user_name", "User") ?: "User"
-    }
+    fun getUserName(): String =
+        prefs.getString("user_name", "User") ?: "User"
 
     fun setDailyGoalMinutes(minutes: Int) {
         prefs.edit().putInt("daily_goal_minutes", minutes).apply()
     }
 
-    fun getDailyGoalMinutes(): Int {
-        return prefs.getInt("daily_goal_minutes", 120) // default 2 hours
-    }
+    fun getDailyGoalMinutes(): Int =
+        prefs.getInt("daily_goal_minutes", 120)
 
-    // Save today's unlock count so tomorrow we can compare "vs yesterday"
+    // ── Unlock count (for vs-yesterday comparison) ───────────────────────────
+
     fun saveUnlockCount(date: String, count: Int) {
         prefs.edit().putInt("unlocks_$date", count).apply()
     }
 
-    // Returns -1 if no data exists for that date
-    fun getUnlockCount(date: String): Int {
-        return prefs.getInt("unlocks_$date", -1)
-    }
+    fun getUnlockCount(date: String): Int =
+        prefs.getInt("unlocks_$date", -1)
 
-    // Tracks whether the one-time 7-day heatmap backfill has run
-    fun isHeatmapBackfilled(): Boolean {
-        return prefs.getBoolean("heatmap_backfilled_v1", false)
-    }
+    // ── Heatmap backfill flag ────────────────────────────────────────────────
+
+    fun isHeatmapBackfilled(): Boolean =
+        prefs.getBoolean("heatmap_backfilled_v1", false)
 
     fun setHeatmapBackfilled(done: Boolean) {
         prefs.edit().putBoolean("heatmap_backfilled_v1", done).apply()
     }
+
+    // ── Addiction score (shared between Home and Profile screens) ────────────
+
+    fun saveLastAddictionScore(score: Int) {
+        prefs.edit().putInt("last_addiction_score", score).apply()
+    }
+
+    fun getLastAddictionScore(): Int =
+        prefs.getInt("last_addiction_score", 0)
 }

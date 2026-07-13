@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-71:12
-INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-71:12
-INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-71:12
-INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-71:12
+ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-77:12
+INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-77:12
+INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-77:12
+INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:1:1-77:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\A\.gradle\caches\8.9\transforms\e152bcec568eebdae587e0def45efcec\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\A\.gradle\caches\8.9\transforms\cd85f0cd60bfab7dd909e3e51be70903\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\A\.gradle\caches\8.9\transforms\d6b9ba0d54ad64741352d9a7213182e5\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
@@ -120,8 +120,8 @@ ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:14:13
 	android:name
 		ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:14:23-70
 application
-ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:18:5-69:19
-INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:18:5-69:19
+ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:18:5-75:19
+INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:18:5-75:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\A\.gradle\caches\8.9\transforms\e152bcec568eebdae587e0def45efcec\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\A\.gradle\caches\8.9\transforms\e152bcec568eebdae587e0def45efcec\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\A\.gradle\caches\8.9\transforms\cd85f0cd60bfab7dd909e3e51be70903\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -244,6 +244,16 @@ ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:64:9-
 		ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:66:13-37
 	android:name
 		ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:65:13-52
+activity#com.mindtrace.app.ui.habits.AddHabitActivity
+ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:69:9-73:58
+	android:screenOrientation
+		ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:72:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:73:13-55
+	android:exported
+		ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:71:13-37
+	android:name
+		ADDED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml:70:13-55
 uses-sdk
 INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\A\Documents\MindTrace\app\src\main\AndroidManifest.xml

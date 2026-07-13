@@ -4,6 +4,10 @@
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-hdpi\\ic_launcher.webp"
     },
     {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_dot_today.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_dot_today.xml"
+    },
+    {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_sign_in.xml.flat",
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_sign_in.xml"
     },
@@ -32,8 +36,16 @@
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xhdpi\\ic_launcher_round.webp"
     },
     {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_add_habit.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_add_habit.xml"
+    },
+    {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_chip_selected.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_chip_selected.xml"
     },
     {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
@@ -78,6 +90,10 @@
     {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_activity_splash.xml.flat",
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\layout_item_habit.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\layout\\item_habit.xml"
     },
     {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_splash.xml.flat",
@@ -188,8 +204,8 @@
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\ic_launcher_background.xml"
     },
     {
-        "merged": "com.mindtrace.app-debug-48:/layout_fragment_insights.xml.flat",
-        "source": "com.mindtrace.app-main-50:/layout/fragment_insights.xml"
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_dot_future.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_dot_future.xml"
     },
     {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_streak_card.xml.flat",
@@ -198,6 +214,14 @@
     {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_button_gradient.xml.flat",
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_chip_unselected.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_chip_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_dot_completed.xml.flat",
+        "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_dot_completed.xml"
     },
     {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\menu_bottom_nav_menu.xml.flat",
@@ -210,5 +234,9 @@
     {
         "merged": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-debug-48:\\drawable_bg_heat_extreme.xml.flat",
         "source": "C:\\Users\\A\\.gradle\\daemon\\8.9\\com.mindtrace.app-main-50:\\drawable\\bg_heat_extreme.xml"
+    },
+    {
+        "merged": "com.mindtrace.app-debug-48:/layout_fragment_profile.xml.flat",
+        "source": "com.mindtrace.app-main-50:/layout/fragment_profile.xml"
     }
 ]
